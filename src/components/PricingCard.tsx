@@ -26,14 +26,14 @@ export default function PricingCard({ plan, billing }: PricingCardProps) {
   return (
     <article
       aria-labelledby={`plan-${id}`}
-      className={`relative flex h-full flex-col rounded-card bg-white p-8 ${
+      className={`relative flex h-full flex-col rounded-card bg-white p-7 md:p-6 lg:p-8 ${
         featured
           ? 'border-2 border-brand shadow-xl shadow-brand/20'
           : 'border border-line'
       }`}
     >
       {featured && (
-        <span className="absolute -top-4 left-8 rounded-full bg-accent px-3 py-1 text-sm font-semibold text-white">
+        <span className="absolute -top-4 left-7 rounded-full bg-accent px-3 py-1 text-sm font-semibold text-white md:left-6 lg:left-8">
           Most popular
         </span>
       )}
