@@ -33,7 +33,7 @@ export default function PricingCard({ plan, billing }: PricingCardProps) {
       }`}
     >
       {featured && (
-        <span className="absolute -top-4 left-7 rounded-full bg-accent px-3 py-1 text-sm font-semibold text-white md:left-6 lg:left-8">
+        <span className="absolute -top-4 left-7 rounded-full bg-accent px-3 py-1 text-sm font-semibold text-navy md:left-6 lg:left-8">
           Most popular
         </span>
       )}

@@ -20,7 +20,7 @@ export default function Hero() {
     <section aria-labelledby="hero-heading" className="overflow-hidden bg-white">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-12 sm:px-6 md:px-10 md:py-16 lg:grid-cols-[1.4fr_1fr] lg:gap-8 lg:px-20 lg:py-24">
         <div className="text-center lg:text-left">
-          <p className="inline-flex items-center gap-2 rounded-full bg-accent/10 px-4 py-2 text-sm font-semibold text-[#C2570C]">
+          <p className="inline-flex items-center gap-2 rounded-full bg-accent/10 px-4 py-2 text-sm font-semibold text-[#A8470A]">
             <span className="size-2 rounded-full bg-accent" aria-hidden="true" />
             Smart Tech For Business
           </p>
